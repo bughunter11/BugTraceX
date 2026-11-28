@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/logo.png" alt="BugTraceX" width="120" />
-
 # BugTraceX
 
 **Network recon toolkit for Android** — host scanning, CIDR sweeps, header analysis and subdomain discovery, in a liquid-glass Material 3 UI.
@@ -15,23 +13,17 @@
 
 </div>
 
-> **Note:** this repository used to hold the Termux/Python version of BugTraceX. It now contains the full Android app. The old script is still available on the [`legacy-termux`](https://github.com/bughunter11/BugTraceX/tree/legacy-termux) branch.
+> **Note:** this repository used to hold the Termux/Python version of BugTraceX. It now hosts the BugTraceX Android app: downloads, screenshots and release notes. The old script is still available on the [`legacy-termux`](https://github.com/bughunter11/BugTraceX/tree/legacy-termux) branch.
 
 ---
 
 ## Screenshots
 
-| Home | Host Scanner | CIDR Scanner |
-|:---:|:---:|:---:|
-| <img src="docs/01_home.png" width="230" /> | <img src="docs/02_host_scanner.png" width="230" /> | <img src="docs/03_cidr_scanner.png" width="230" /> |
-
-| Host Checker | Subfinder | Scan History |
-|:---:|:---:|:---:|
-| <img src="docs/04_host_checker.png" width="230" /> | <img src="docs/05_subfinder.png" width="230" /> | <img src="docs/06_history.png" width="230" /> |
-
-| Settings | Themes & Accents | In-app Update |
-|:---:|:---:|:---:|
-| <img src="docs/07_settings.png" width="230" /> | <img src="docs/08_themes.png" width="230" /> | <img src="docs/09_update.png" width="230" /> |
+<table>
+<tr><td align="center"><img src="docs/Screenshot_20261128_093444.jpg" width="230" /></td><td align="center"><img src="docs/Screenshot_20261128_093449.jpg" width="230" /></td><td align="center"><img src="docs/Screenshot_20261128_093452.jpg" width="230" /></td></tr>
+<tr><td align="center"><img src="docs/Screenshot_20261128_093456.jpg" width="230" /></td><td align="center"><img src="docs/Screenshot_20261128_093459.jpg" width="230" /></td><td align="center"><img src="docs/Screenshot_20261128_093503.jpg" width="230" /></td></tr>
+<tr><td align="center"><img src="docs/Screenshot_20261128_093528.jpg" width="230" /></td></tr>
+</table>
 
 ---
 
