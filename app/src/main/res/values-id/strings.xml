@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BugTraceX</string>
+    <string name="host_scanner">Pemindai Host</string>
+    <string name="cidr_scanner">Pemindai CIDR</string>
+    <string name="start_scan">Mulai Pindai</string>
+    <string name="stop_scan">Hentikan Pindai</string>
+    <string name="scan_results">Hasil Pemindaian</string>
+    <string name="target_hint">Masukkan target (domain/IP)</string>
+    <string name="cidr_hint">Masukkan CIDR (mis. 192.168.1.0/24)</string>
+    <string name="port_hint">Port (default 80)</string>
+    <string name="threads_hint">Thread (default 50)</string>
+    <string name="timeout_hint">Batas waktu (default 5 dtk)</string>
+    <string name="scanning">Memindai…</string>
+    <string name="scan_complete">Pemindaian selesai</string>
+    <string name="scan_stopped">Pemindaian dihentikan</string>
+    <string name="no_results">Tidak ada hasil</string>
+    <string name="clear_results">Hapus</string>
+    <string name="export_results">Ekspor</string>
+    <string name="live_hosts">Aktif: %d</string>
+    <string name="scanned_count">Dipindai: %d</string>
+    <string name="speed">%s req/dtk</string>
+    <string name="cdn_detected">CDN terdeteksi</string>
+    <string name="real_ip">IP asli</string>
+    <string name="status_code">Status</string>
+    <string name="server_type">Server</string>
+    <string name="error_invalid_input">Input tidak valid</string>
+    <string name="error_no_internet">Tidak ada koneksi internet</string>
+    <string name="error_timeout">Waktu permintaan habis</string>
+</resources>

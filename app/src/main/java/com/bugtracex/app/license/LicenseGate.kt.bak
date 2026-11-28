@@ -1,0 +1,142 @@
+package com.bugtracex.app.license
+
+import android.app.Activity
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.content.Context
+import android.content.ContextWrapper
+import android.widget.Toast
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.DialogProperties
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+
+private fun Context.findActivity(): Activity? {
+    var c: Context? = this
+    while (c is ContextWrapper) {
+        if (c is Activity) return c
+        c = c.baseContext
+    }
+    return null
+}
+
+/**
+ * Poora app content isi ke andar. License Valid nahi to content compose hi nahi hota,
+ * sirf "Device Verification" dialog dikhta hai (dismiss nahi hota).
+ */
+@Composable
+fun LicenseGate(content: @Composable () -> Unit) {
+    val ctx = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val deviceId = remember { LicenseManager.deviceId(ctx) }
+
+    var state by remember { mutableStateOf<LicenseState>(LicenseManager.check(ctx)) }
+    var busy by remember { mutableStateOf(false) }
+
+    // App khulte / wapas aate hi server se check
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
+        scope.launch {
+            busy = true
+            state = LicenseManager.ensure(ctx)
+            busy = false
+        }
+    }
+
+    // App khula ho aur token beech me expire ho jaye to bhi lock
+    LaunchedEffect(state) {
+        val s = state
+        if (s is LicenseState.Valid) {
+            delay((s.secondsLeft + 1) * 1000)
+            state = LicenseManager.ensure(ctx)
+        }
+    }
+
+    // Admin approval ka intezaar: har 10 sec me khud check
+    LaunchedEffect(state is LicenseState.Pending) {
+        while (state is LicenseState.Pending) {
+            delay(10_000)
+            if (state is LicenseState.Pending) state = LicenseManager.sync(ctx)
+        }
+    }
+
+    if (state is LicenseState.Valid) {
+        content()
+        return
+    }
+
+    val s = state
+    val msg = when (s) {
+        is LicenseState.Pending ->
+            "Request sent. Waiting for admin approval. This screen checks automatically."
+        is LicenseState.Rejected ->
+            "This device was rejected by the admin."
+        is LicenseState.Expired ->
+            "License check is due. Connect to the internet and tap Check."
+        is LicenseState.NetworkError ->
+            "Could not reach the server. Check your internet and tap Check."
+        is LicenseState.Blocked ->
+            if (s.reason == "clock") "Device date/time looks wrong. Turn on automatic date & time."
+            else "License data is invalid. Tap Check to verify again."
+        else -> "Verifying this device..."
+    }
+
+    AlertDialog(
+        onDismissRequest = { /* band nahi hoga */ },
+        properties = DialogProperties(dismissOnBackPress = false, dismissOnClickOutside = false),
+        title = { Text("Device Verification") },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(msg, style = MaterialTheme.typography.bodyMedium)
+                Text("Device ID", style = MaterialTheme.typography.labelMedium)
+                Text(deviceId, fontFamily = FontFamily.Monospace, style = MaterialTheme.typography.bodyLarge)
+                TextButton(onClick = {
+                    val cm = ctx.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+                    cm.setPrimaryClip(ClipData.newPlainText("Device ID", deviceId))
+                    Toast.makeText(ctx, "Device ID copied", Toast.LENGTH_SHORT).show()
+                }) { Text("Copy ID") }
+                if (busy) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        CircularProgressIndicator(modifier = Modifier.size(18.dp), strokeWidth = 2.dp)
+                        Text("Contacting server...", style = MaterialTheme.typography.bodySmall)
+                    }
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(
+                enabled = !busy,
+                onClick = {
+                    scope.launch {
+                        busy = true
+                        state = LicenseManager.ensure(ctx)
+                        busy = false
+                    }
+                }
+            ) { Text("Check") }
+        },
+        dismissButton = {
+            TextButton(onClick = { ctx.findActivity()?.finishAffinity() }) { Text("Exit") }
+        }
+    )
+}

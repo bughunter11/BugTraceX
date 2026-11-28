@@ -1,0 +1,102 @@
+=== WORKSPACE BUILD RELEASE: /storage/emulated/0/ZyroStudio/Projects/BugTraceX ===
+pull: 3 copy, 251 same, 1 purani hata di  BugTraceX -> private workspace
+[sign] keystore.properties mili par keystore file nahi mili: /data/data/com.termux/files/home/islandify.jks
+[sign] project me key nahi, shared key use ho rahi hai: /storage/emulated/0/ZyroStudio/Keys/zyro-release.jks
+[sign] project ki apni key mili: zyro-release.jks (alias=islandify) -> isi se sign hoga
+=== ZYRO project build (stage 10) ===
+free=65982 MB  MemAvailable: 1725204 kB  SwapFree: 4956736 kB
+  ✓  Project ko Gradle 8.14.3 chahiye: installed hai
+→  Pre-build checks
+  ✓  Gradle 8.14.3 detect hua -> JDK 21 use ho raha hai (JAVA_HOME auto-set)
+  →  Internet connectivity check ho raha hai...
+  ✓  Internet OK
+  pichhle builds ka average: 11m 27s
+→  Gradle chal raha hai... (live output neeche)
+  ✓  Lib-path fix (v1b): liblzma conflict hata diya, native libs (Room/sqlite) load honge
+[8a AAPT2-WRAPPER] exit=0: Android Asset Packaging Tool (aapt) 2.20-android-16.0.0_r4
+  ✓  release build: R8 ON (minify + shrinkResources). Off karna ho to Settings me switch.
+  ·  Fast build mode off (Settings)
+[10 PROJECT-ASSEMBLE] running (first run downloads AGP etc; keep screen on, app in foreground, Wi-Fi)  MemAvailable: 1739972 kB  SwapFree: 4909980 kB
+Reusing configuration cache.
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:extractProguardFiles UP-TO-DATE
+> Task :app:buildKotlinToolingMetadata UP-TO-DATE
+> Task :app:generateReleaseResValues UP-TO-DATE
+> Task :app:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :app:generateReleaseResources UP-TO-DATE
+> Task :app:checkReleaseAarMetadata UP-TO-DATE
+> Task :app:mapReleaseSourceSetPaths UP-TO-DATE
+> Task :app:mergeReleaseNativeLibs NO-SOURCE
+> Task :app:mergeReleaseResources UP-TO-DATE
+> Task :app:createReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :app:packageReleaseResources UP-TO-DATE
+> Task :app:stripReleaseDebugSymbols NO-SOURCE
+> Task :app:extractDeepLinksRelease UP-TO-DATE
+> Task :app:extractReleaseNativeSymbolTables NO-SOURCE
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:mergeReleaseStartupProfile UP-TO-DATE
+> Task :app:mergeReleaseShaders UP-TO-DATE
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:mergeReleaseArtProfile UP-TO-DATE
+> Task :app:processReleaseMainManifest UP-TO-DATE
+> Task :app:mergeReleaseAssets UP-TO-DATE
+> Task :app:extractReleaseVersionControlInfo UP-TO-DATE
+> Task :app:checkReleaseDuplicateClasses UP-TO-DATE
+> Task :app:processReleaseManifest UP-TO-DATE
+> Task :app:compressReleaseAssets UP-TO-DATE
+> Task :app:validateSigningRelease UP-TO-DATE
+> Task :app:writeReleaseAppMetadata UP-TO-DATE
+> Task :app:writeReleaseSigningConfigVersions UP-TO-DATE
+> Task :app:processReleaseManifestForPackage UP-TO-DATE
+> Task :app:javaPreCompileRelease UP-TO-DATE
+> Task :app:collectReleaseDependencies UP-TO-DATE
+> Task :app:sdkReleaseDependencyData UP-TO-DATE
+> Task :app:processReleaseNavigationResources UP-TO-DATE
+> Task :app:compileReleaseNavigationResources UP-TO-DATE
+> Task :app:parseReleaseLocalResources UP-TO-DATE
+> Task :app:processReleaseResources UP-TO-DATE
+> Task :app:kspReleaseKotlin
+> Task :app:compileReleaseKotlin
+w: file:///data/user/0/com.zyronix.zyrostudio/files/home/projects/current/app/src/main/java/com/bugtracex/app/engine/ScanEngine.kt:149:47 This declaration needs opt-in. Its usage should be marked with '@kotlinx.coroutines.ExperimentalCoroutinesApi' or '@OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)'
+w: file:///data/user/0/com.zyronix.zyrostudio/files/home/projects/current/app/src/main/java/com/bugtracex/app/engine/SubfinderEngine.kt:29:62 This declaration needs opt-in. Its usage should be marked with '@kotlinx.coroutines.ExperimentalCoroutinesApi' or '@OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)'
+> Task :app:processReleaseJavaRes UP-TO-DATE
+> Task :app:mergeReleaseJavaResource UP-TO-DATE
+> Task :app:compileReleaseJavaWithJavac
+> Task :app:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :app:generateReleaseLintVitalReportModel
+> Task :app:expandReleaseArtProfileWildcards
+> Task :app:lintVitalAnalyzeRelease
+> Task :app:minifyReleaseWithR8
+> Task :app:lintVitalAnalyzeRelease
+Warning: Unable to initialize metrics, ensure /data/data/com.termux/files/home/.android is writable, details: /data/data/com.termux/files/home/.android/analytics.settings (Permission denied)
+> Task :app:lintVitalReportRelease UP-TO-DATE
+> Task :app:lintVitalRelease
+> Task :app:convertShrunkResourcesToBinaryRelease UP-TO-DATE
+> Task :app:optimizeReleaseResources UP-TO-DATE
+> Task :app:compileReleaseArtProfile
+> Task :app:packageRelease
+> Task :app:assembleRelease
+> Task :app:createReleaseApkListingFileRedirect UP-TO-DATE
+BUILD SUCCESSFUL in 15m 52s
+48 actionable tasks: 10 executed, 38 up-to-date
+Configuration cache entry reused.
+→ Sabse slow tasks
+  ⏱ minifyReleaseWithR8 · 430s
+  ⏱ lintVitalRelease · 301s
+  ⏱ compileReleaseKotlin · 110s
+  ⏱ kspReleaseKotlin · 29s
+  ⏱ expandReleaseArtProfileWildcards · 23s
+  ⏱ mergeReleaseJavaResource · 11s
+  ⏱ processReleaseResources · 10s
+  ⏱ lintVitalAnalyzeRelease · 6s
+[10 PROJECT-ASSEMBLE] exit=0 (953s)  MemAvailable: 906748 kB  SwapFree: 4296948 kB
+  package: name='com.bugtracex.app' versionCode='6' versionName='1.0' platformBuildVersionName='14' platformBuildVersionCode='34' co
+  launchable-activity: name='com.bugtracex.app.MainActivity'  label='' icon=''
+  ✓  R8 chala (minifyReleaseWithR8)
+PROJECT BUILD: PASS release app-release.apk (5951 KB). Now press 3 = Install built APK.
+Note: release package = original id. Debug alag (.debug) install hota hai, dono saath rahenge.
+APK saved: /storage/emulated/0/ZyroStudio/Projects/BugTraceX/app/build/outputs/apk/release/app-release.apk
+[sign] apksigner verify exit=0: Signer #1 certificate DN: CN=Islandify, OU=Unknown, O=Unknown, L=Unknown, ST=Unknown, C=IN | Signer #1 certificate SHA-256 digest: edfc56d57144450d147fb35860777ab69b230be9a066c9e87905580ac31717d4 | Signer #1 certificate SHA-1 digest: 321f70c9ec59d9977107b4de62e22395b7d49eae

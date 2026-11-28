@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BugTraceX</string>
+    <string name="host_scanner">హోస్ట్ స్కానర్</string>
+    <string name="cidr_scanner">CIDR స్కానర్</string>
+    <string name="start_scan">స్కాన్ ప్రారంభించండి</string>
+    <string name="stop_scan">స్కాన్ ఆపండి</string>
+    <string name="scan_results">స్కాన్ ఫలితాలు</string>
+    <string name="target_hint">టార్గెట్ నమోదు చేయండి (డొమైన్/IP)</string>
+    <string name="cidr_hint">CIDR నమోదు చేయండి (ఉదా. 192.168.1.0/24)</string>
+    <string name="port_hint">పోర్ట్ (డిఫాల్ట్ 80)</string>
+    <string name="threads_hint">థ్రెడ్స్ (డిఫాల్ట్ 50)</string>
+    <string name="timeout_hint">టైమ్ అవుట్ (డిఫాల్ట్ 5 సెకన్లు)</string>
+    <string name="scanning">స్కాన్ అవుతోంది…</string>
+    <string name="scan_complete">స్కాన్ పూర్తయింది</string>
+    <string name="scan_stopped">స్కాన్ ఆపబడింది</string>
+    <string name="no_results">ఫలితాలు ఏవీ కనుగొనబడలేదు</string>
+    <string name="clear_results">క్లియర్</string>
+    <string name="export_results">ఎగుమతి</string>
+    <string name="live_hosts">లైవ్: %d</string>
+    <string name="scanned_count">స్కాన్ చేసినవి: %d</string>
+    <string name="speed">%s అభ్యర్థనలు/సెకను</string>
+    <string name="cdn_detected">CDN గుర్తించబడింది</string>
+    <string name="real_ip">అసలు IP</string>
+    <string name="status_code">స్థితి</string>
+    <string name="server_type">సర్వర్</string>
+    <string name="error_invalid_input">చెల్లని ఇన్పుట్</string>
+    <string name="error_no_internet">ఇంటర్నెట్ కనెక్షన్ లేదు</string>
+    <string name="error_timeout">అభ్యర్థన సమయం ముగిసింది</string>
+</resources>

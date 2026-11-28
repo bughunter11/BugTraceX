@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="primary">#6C1A8C</color>
+    <color name="primary_dark">#4A0E62</color>
+    <color name="accent">#00BCD4</color>
+
+    <!-- Surfaces -->
+    <color name="surface">#FAFAFA</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="screen_background">#F5F6FA</color>
+
+    <!-- Text -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_label">#7B1FA2</color>
+
+    <!-- Header (gradient banner) -->
+    <color name="header_title">#FFFFFF</color>
+    <color name="header_subtitle">#E0E0E0</color>
+    <color name="results_header_bg">#6A0DAD</color>
+
+    <!-- Divider / borders -->
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Semantic status -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+    <color name="danger_dark">#B71C1C</color>
+
+    <!-- CDN / IP tags -->
+    <color name="cdn_color">#E91E63</color>
+    <color name="ip_color">#009688</color>
+
+    <!-- Gradient -->
+    <color name="gradient_start">#7B1FA2</color>
+    <color name="gradient_end">#00BCD4</color>
+
+    <!-- HTTP status code coloring -->
+    <color name="status_200">#4CAF50</color>
+    <color name="status_3xx">#FF9800</color>
+    <color name="status_4xx">#F44336</color>
+    <color name="status_5xx">#9C27B0</color>
+    <color name="status_unknown">#757575</color>
+
+    <!-- Console / terminal-style output area (host checker) -->
+    <color name="console_background">#1E2A3A</color>
+    <color name="console_text">#E2E8F0</color>
+
+    <!-- Theme picker dialog -->
+    <color name="theme_option_selected_bg">#F3E5F5</color>
+    <color name="theme_option_default_bg">#F5F6FA</color>
+
+    <color name="ic_launcher_background_color">#1F1747</color>
+</resources>

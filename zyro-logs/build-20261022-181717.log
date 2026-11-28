@@ -1,0 +1,65 @@
+=== WORKSPACE BUILD RELEASE: /storage/emulated/0/ZyroStudio/Projects/BugTraceX ===
+pull: 0 copy, 275 same, 1 purani hata di  BugTraceX -> private workspace
+[sign] keystore.properties mili par keystore file nahi mili: /data/data/com.termux/files/home/islandify.jks
+[sign] project me key nahi, shared key use ho rahi hai: /storage/emulated/0/ZyroStudio/Keys/zyro-release.jks
+[sign] project ki apni key mili: zyro-release.jks (alias=islandify) -> isi se sign hoga
+=== ZYRO project build (stage 10) ===
+free=65871 MB  MemAvailable: 1781964 kB  SwapFree: 5116984 kB
+  ✓  Project ko Gradle 8.14.3 chahiye: installed hai
+→  Pre-build checks
+  ✓  Gradle 8.14.3 detect hua -> JDK 21 use ho raha hai (JAVA_HOME auto-set)
+  →  Internet connectivity check ho raha hai...
+  ✓  Internet OK
+  pichhle builds ka average: 12m 45s
+→  Gradle chal raha hai... (live output neeche)
+  ✓  Lib-path fix (v1b): liblzma conflict hata diya, native libs (Room/sqlite) load honge
+[8a AAPT2-WRAPPER] exit=0: Android Asset Packaging Tool (aapt) 2.20-android-16.0.0_r4
+  ✓  release build: R8 ON (minify + shrinkResources). Off karna ho to Settings me switch.
+  ·  Fast build mode off (Settings)
+[10 PROJECT-ASSEMBLE] running (first run downloads AGP etc; keep screen on, app in foreground, Wi-Fi)  MemAvailable: 1796288 kB  SwapFree: 5116984 kB
+Reusing configuration cache.
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:extractProguardFiles UP-TO-DATE
+> Task :app:buildKotlinToolingMetadata UP-TO-DATE
+> Task :app:generateReleaseResValues UP-TO-DATE
+> Task :app:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :app:createReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :app:generateReleaseResources
+> Task :app:checkReleaseDuplicateClasses UP-TO-DATE
+> Task :app:checkReleaseAarMetadata UP-TO-DATE
+> Task :app:mergeReleaseNativeLibs NO-SOURCE
+> Task :app:stripReleaseDebugSymbols NO-SOURCE
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:extractDeepLinksRelease UP-TO-DATE
+> Task :app:extractReleaseNativeSymbolTables NO-SOURCE
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:mergeReleaseArtProfile UP-TO-DATE
+> Task :app:javaPreCompileRelease UP-TO-DATE
+> Task :app:mergeReleaseShaders UP-TO-DATE
+> Task :app:processReleaseMainManifest UP-TO-DATE
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:mergeReleaseStartupProfile UP-TO-DATE
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:processReleaseManifest UP-TO-DATE
+> Task :app:extractReleaseVersionControlInfo UP-TO-DATE
+> Task :app:mergeReleaseAssets UP-TO-DATE
+> Task :app:compressReleaseAssets UP-TO-DATE
+> Task :app:validateSigningRelease UP-TO-DATE
+> Task :app:writeReleaseAppMetadata UP-TO-DATE
+> Task :app:writeReleaseSigningConfigVersions UP-TO-DATE
+> Task :app:collectReleaseDependencies UP-TO-DATE
+> Task :app:sdkReleaseDependencyData UP-TO-DATE
+> Task :app:processReleaseNavigationResources
+> Task :app:compileReleaseNavigationResources UP-TO-DATE
+> Task :app:processReleaseManifestForPackage
+> Task :app:packageReleaseResources
+> Task :app:parseReleaseLocalResources
+> Task :app:mergeReleaseResources
+→ Sabse slow tasks
+  ⏱ parseReleaseLocalResources · 8s
+  ⏱ (configure+start) · 3s
+[10 PROJECT-ASSEMBLE] exit=null (15s)  MemAvailable: 1642364 kB  SwapFree: 5267824 kB
+[10 PROJECT-ASSEMBLE] FAIL: CANCELLED by user  (full log: files/home/logs/10.log)
+PROJECT BUILD: FAIL (see error lines above; full log: files/home/logs/10.log)

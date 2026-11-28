@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BugTraceX</string>
+    <string name="host_scanner">Trình quét máy chủ</string>
+    <string name="cidr_scanner">Trình quét CIDR</string>
+    <string name="start_scan">Bắt đầu quét</string>
+    <string name="stop_scan">Dừng quét</string>
+    <string name="scan_results">Kết quả quét</string>
+    <string name="target_hint">Nhập mục tiêu (tên miền/IP)</string>
+    <string name="cidr_hint">Nhập CIDR (vd: 192.168.1.0/24)</string>
+    <string name="port_hint">Cổng (mặc định 80)</string>
+    <string name="threads_hint">Luồng (mặc định 50)</string>
+    <string name="timeout_hint">Thời gian chờ (mặc định 5 giây)</string>
+    <string name="scanning">Đang quét…</string>
+    <string name="scan_complete">Quét hoàn tất</string>
+    <string name="scan_stopped">Đã dừng quét</string>
+    <string name="no_results">Không tìm thấy kết quả</string>
+    <string name="clear_results">Xóa</string>
+    <string name="export_results">Xuất</string>
+    <string name="live_hosts">Hoạt động: %d</string>
+    <string name="scanned_count">Đã quét: %d</string>
+    <string name="speed">%s yêu cầu/giây</string>
+    <string name="cdn_detected">Phát hiện CDN</string>
+    <string name="real_ip">IP thật</string>
+    <string name="status_code">Trạng thái</string>
+    <string name="server_type">Máy chủ</string>
+    <string name="error_invalid_input">Đầu vào không hợp lệ</string>
+    <string name="error_no_internet">Không có kết nối Internet</string>
+    <string name="error_timeout">Yêu cầu hết thời gian chờ</string>
+</resources>

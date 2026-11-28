@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BugTraceX</string>
+    <string name="host_scanner">ホストスキャナー</string>
+    <string name="cidr_scanner">CIDRスキャナー</string>
+    <string name="start_scan">スキャン開始</string>
+    <string name="stop_scan">スキャン停止</string>
+    <string name="scan_results">スキャン結果</string>
+    <string name="target_hint">ターゲットを入力（ドメイン/IP）</string>
+    <string name="cidr_hint">CIDRを入力（例: 192.168.1.0/24）</string>
+    <string name="port_hint">ポート（デフォルト 80）</string>
+    <string name="threads_hint">スレッド数（デフォルト 50）</string>
+    <string name="timeout_hint">タイムアウト（デフォルト 5秒）</string>
+    <string name="scanning">スキャン中…</string>
+    <string name="scan_complete">スキャン完了</string>
+    <string name="scan_stopped">スキャンを停止しました</string>
+    <string name="no_results">結果が見つかりません</string>
+    <string name="clear_results">クリア</string>
+    <string name="export_results">エクスポート</string>
+    <string name="live_hosts">稼働中: %d</string>
+    <string name="scanned_count">スキャン済み: %d</string>
+    <string name="speed">%s リクエスト/秒</string>
+    <string name="cdn_detected">CDNを検出</string>
+    <string name="real_ip">実IP</string>
+    <string name="status_code">ステータス</string>
+    <string name="server_type">サーバー</string>
+    <string name="error_invalid_input">無効な入力</string>
+    <string name="error_no_internet">インターネット接続がありません</string>
+    <string name="error_timeout">リクエストがタイムアウトしました</string>
+</resources>

@@ -1,0 +1,93 @@
+=== WORKSPACE BUILD RELEASE: /storage/emulated/0/ZyroStudio/Projects/BugTraceX ===
+pull: 40 copy, 240 same, 1 purani hata di  BugTraceX -> private workspace
+[sign] keystore.properties mili par keystore file nahi mili: /data/data/com.termux/files/home/islandify.jks
+[sign] project me key nahi, shared key use ho rahi hai: /storage/emulated/0/ZyroStudio/Keys/zyro-release.jks
+[sign] project ki apni key mili: zyro-release.jks (alias=islandify) -> isi se sign hoga
+=== ZYRO project build (stage 10) ===
+free=65823 MB  MemAvailable: 1757740 kB  SwapFree: 5359280 kB
+  ✓  Project ko Gradle 8.14.3 chahiye: installed hai
+→  Pre-build checks
+  ✓  Gradle 8.14.3 detect hua -> JDK 21 use ho raha hai (JAVA_HOME auto-set)
+  →  Internet connectivity check ho raha hai...
+  ✓  Internet OK
+  pichhle builds ka average: 12m 45s
+→  Gradle chal raha hai... (live output neeche)
+  ✓  Lib-path fix (v1b): liblzma conflict hata diya, native libs (Room/sqlite) load honge
+[8a AAPT2-WRAPPER] exit=0: Android Asset Packaging Tool (aapt) 2.20-android-16.0.0_r4
+  ✓  release build: R8 ON (minify + shrinkResources). Off karna ho to Settings me switch.
+  ·  Fast build mode off (Settings)
+[10 PROJECT-ASSEMBLE] running (first run downloads AGP etc; keep screen on, app in foreground, Wi-Fi)  MemAvailable: 1757476 kB  SwapFree: 5360560 kB
+Starting a Gradle Daemon, 1 busy Daemon could not be reused, use --status for details
+Unable to initialize metrics, ensure /data/data/com.termux/files/home/.android is writable, details: /data/data/com.termux/files/home/.android/analytics.settings (Permission denied)
+Reusing configuration cache.
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:extractProguardFiles UP-TO-DATE
+> Task :app:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :app:generateReleaseResValues UP-TO-DATE
+> Task :app:buildKotlinToolingMetadata UP-TO-DATE
+> Task :app:generateReleaseResources
+> Task :app:checkReleaseDuplicateClasses UP-TO-DATE
+> Task :app:checkReleaseAarMetadata UP-TO-DATE
+> Task :app:mergeReleaseNativeLibs NO-SOURCE
+> Task :app:stripReleaseDebugSymbols NO-SOURCE
+> Task :app:createReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractReleaseNativeSymbolTables NO-SOURCE
+> Task :app:processReleaseNavigationResources
+> Task :app:extractDeepLinksRelease UP-TO-DATE
+> Task :app:compileReleaseNavigationResources UP-TO-DATE
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:mergeReleaseStartupProfile UP-TO-DATE
+> Task :app:mergeReleaseShaders UP-TO-DATE
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:javaPreCompileRelease UP-TO-DATE
+> Task :app:extractReleaseVersionControlInfo UP-TO-DATE
+> Task :app:collectReleaseDependencies UP-TO-DATE
+> Task :app:sdkReleaseDependencyData UP-TO-DATE
+> Task :app:validateSigningRelease UP-TO-DATE
+> Task :app:writeReleaseAppMetadata UP-TO-DATE
+> Task :app:writeReleaseSigningConfigVersions UP-TO-DATE
+> Task :app:mergeReleaseAssets UP-TO-DATE
+> Task :app:compressReleaseAssets UP-TO-DATE
+> Task :app:mergeReleaseArtProfile UP-TO-DATE
+> Task :app:packageReleaseResources FAILED
+ERROR: /data/user/0/com.zyronix.zyrostudio/files/home/projects/current/app/src/main/res/values-hi/strings.xml.bak: Resource and asset merger: The file name must end with .xml
+> Task :app:mergeReleaseResources
+ERROR: /data/user/0/com.zyronix.zyrostudio/files/home/projects/current/app/src/main/res/values-hi/strings.xml.bak: Resource and asset merger: The file name must end with .xml
+> Task :app:mergeReleaseResources FAILED
+> Task :app:processReleaseMainManifest
+FAILURE: Build completed with 2 failures.
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:packageReleaseResources'.
+> /data/user/0/com.zyronix.zyrostudio/files/home/projects/current/app/src/main/res/values-hi/strings.xml.bak: Error: The file name must end with .xml
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:mergeReleaseResources'.
+> /data/user/0/com.zyronix.zyrostudio/files/home/projects/current/app/src/main/res/values-hi/strings.xml.bak: Error: The file name must end with .xml
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+BUILD FAILED in 31s
+27 actionable tasks: 6 executed, 21 up-to-date
+Configuration cache entry reused.
+→ Sabse slow tasks
+  ⏱ (configure+start) · 23s
+  ⏱ generateReleaseResources · 3s
+[10 PROJECT-ASSEMBLE] exit=1 (32s)  MemAvailable: 1609156 kB  SwapFree: 5518152 kB
+[10 PROJECT-ASSEMBLE] FAIL: exit=1  (full log: files/home/logs/10.log)
+PROJECT BUILD: FAIL (see error lines above; full log: files/home/logs/10.log)

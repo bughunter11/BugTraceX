@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand (slightly brighter for dark bg contrast) -->
+    <color name="primary">#B388CE</color>
+    <color name="primary_dark">#1A0E24</color>
+    <color name="accent">#4DD8EA</color>
+
+    <!-- Surfaces -->
+    <color name="surface">#121016</color>
+    <color name="on_surface">#ECE6F0</color>
+    <color name="card_background">#1E1B24</color>
+    <color name="screen_background">#0F0D13</color>
+
+    <!-- Text -->
+    <color name="text_primary">#EDEDED</color>
+    <color name="text_secondary">#B0AAB8</color>
+    <color name="text_hint">#7A7482</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_label">#CE93D8</color>
+
+    <!-- Header (gradient banner stays vivid in both themes) -->
+    <color name="header_title">#FFFFFF</color>
+    <color name="header_subtitle">#D8CCE0</color>
+    <color name="results_header_bg">#3B0A63</color>
+
+    <!-- Divider / borders -->
+    <color name="divider">#332E3D</color>
+
+    <!-- Semantic status (kept legible on dark bg) -->
+    <color name="success">#66BB6A</color>
+    <color name="warning">#FFA726</color>
+    <color name="error">#EF5350</color>
+    <color name="info">#42A5F5</color>
+    <color name="danger_dark">#8E1414</color>
+
+    <!-- CDN / IP tags -->
+    <color name="cdn_color">#F06292</color>
+    <color name="ip_color">#4DB6AC</color>
+
+    <!-- Gradient -->
+    <color name="gradient_start">#4A0E62</color>
+    <color name="gradient_end">#0097A7</color>
+
+    <!-- HTTP status code coloring -->
+    <color name="status_200">#66BB6A</color>
+    <color name="status_3xx">#FFA726</color>
+    <color name="status_4xx">#EF5350</color>
+    <color name="status_5xx">#BA68C8</color>
+    <color name="status_unknown">#9E98A6</color>
+
+    <!-- Console / terminal-style output area (host checker) -->
+    <color name="console_background">#0D141F</color>
+    <color name="console_text">#E2E8F0</color>
+
+    <!-- Theme picker dialog -->
+    <color name="theme_option_selected_bg">#3B0A63</color>
+    <color name="theme_option_default_bg">#1A171F</color>
+
+    <color name="ic_launcher_background_color">#4A0E62</color>
+</resources>

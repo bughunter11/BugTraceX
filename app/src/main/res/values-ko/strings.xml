@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BugTraceX</string>
+    <string name="host_scanner">호스트 스캐너</string>
+    <string name="cidr_scanner">CIDR 스캐너</string>
+    <string name="start_scan">스캔 시작</string>
+    <string name="stop_scan">스캔 중지</string>
+    <string name="scan_results">스캔 결과</string>
+    <string name="target_hint">대상 입력 (도메인/IP)</string>
+    <string name="cidr_hint">CIDR 입력 (예: 192.168.1.0/24)</string>
+    <string name="port_hint">포트 (기본값 80)</string>
+    <string name="threads_hint">스레드 (기본값 50)</string>
+    <string name="timeout_hint">제한 시간 (기본값 5초)</string>
+    <string name="scanning">스캔 중…</string>
+    <string name="scan_complete">스캔 완료</string>
+    <string name="scan_stopped">스캔이 중지되었습니다</string>
+    <string name="no_results">결과를 찾을 수 없습니다</string>
+    <string name="clear_results">지우기</string>
+    <string name="export_results">내보내기</string>
+    <string name="live_hosts">활성: %d</string>
+    <string name="scanned_count">스캔됨: %d</string>
+    <string name="speed">%s 요청/초</string>
+    <string name="cdn_detected">CDN 감지됨</string>
+    <string name="real_ip">실제 IP</string>
+    <string name="status_code">상태</string>
+    <string name="server_type">서버</string>
+    <string name="error_invalid_input">잘못된 입력</string>
+    <string name="error_no_internet">인터넷에 연결되어 있지 않습니다</string>
+    <string name="error_timeout">요청 시간이 초과되었습니다</string>
+</resources>

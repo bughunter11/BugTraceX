@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BugTraceX</string>
+    <string name="host_scanner">Host Tarayıcı</string>
+    <string name="cidr_scanner">CIDR Tarayıcı</string>
+    <string name="start_scan">Taramayı Başlat</string>
+    <string name="stop_scan">Taramayı Durdur</string>
+    <string name="scan_results">Tarama Sonuçları</string>
+    <string name="target_hint">Hedef girin (alan adı/IP)</string>
+    <string name="cidr_hint">CIDR girin (ör. 192.168.1.0/24)</string>
+    <string name="port_hint">Port (varsayılan 80)</string>
+    <string name="threads_hint">İş parçacığı (varsayılan 50)</string>
+    <string name="timeout_hint">Zaman aşımı (varsayılan 5 sn)</string>
+    <string name="scanning">Taranıyor…</string>
+    <string name="scan_complete">Tarama tamamlandı</string>
+    <string name="scan_stopped">Tarama durduruldu</string>
+    <string name="no_results">Sonuç bulunamadı</string>
+    <string name="clear_results">Temizle</string>
+    <string name="export_results">Dışa aktar</string>
+    <string name="live_hosts">Canlı: %d</string>
+    <string name="scanned_count">Taranan: %d</string>
+    <string name="speed">%s istek/sn</string>
+    <string name="cdn_detected">CDN algılandı</string>
+    <string name="real_ip">Gerçek IP</string>
+    <string name="status_code">Durum</string>
+    <string name="server_type">Sunucu</string>
+    <string name="error_invalid_input">Geçersiz giriş</string>
+    <string name="error_no_internet">İnternet bağlantısı yok</string>
+    <string name="error_timeout">İstek zaman aşımına uğradı</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BugTraceX</string>
+    <string name="host_scanner">ஹோஸ்ட் ஸ்கேனர்</string>
+    <string name="cidr_scanner">CIDR ஸ்கேனர்</string>
+    <string name="start_scan">ஸ்கேனைத் தொடங்கு</string>
+    <string name="stop_scan">ஸ்கேனை நிறுத்து</string>
+    <string name="scan_results">ஸ்கேன் முடிவுகள்</string>
+    <string name="target_hint">இலக்கை உள்ளிடவும் (டொமைன்/IP)</string>
+    <string name="cidr_hint">CIDR ஐ உள்ளிடவும் (எ.கா. 192.168.1.0/24)</string>
+    <string name="port_hint">போர்ட் (இயல்புநிலை 80)</string>
+    <string name="threads_hint">த்ரெட்கள் (இயல்புநிலை 50)</string>
+    <string name="timeout_hint">காலக்கெடு (இயல்புநிலை 5 வினாடி)</string>
+    <string name="scanning">ஸ்கேன் செய்யப்படுகிறது…</string>
+    <string name="scan_complete">ஸ்கேன் முடிந்தது</string>
+    <string name="scan_stopped">ஸ்கேன் நிறுத்தப்பட்டது</string>
+    <string name="no_results">முடிவுகள் எதுவும் இல்லை</string>
+    <string name="clear_results">அழி</string>
+    <string name="export_results">ஏற்றுமதி</string>
+    <string name="live_hosts">செயலில்: %d</string>
+    <string name="scanned_count">ஸ்கேன் செய்யப்பட்டவை: %d</string>
+    <string name="speed">%s கோரிக்கைகள்/வி</string>
+    <string name="cdn_detected">CDN கண்டறியப்பட்டது</string>
+    <string name="real_ip">உண்மையான IP</string>
+    <string name="status_code">நிலை</string>
+    <string name="server_type">சேவையகம்</string>
+    <string name="error_invalid_input">தவறான உள்ளீடு</string>
+    <string name="error_no_internet">இணைய இணைப்பு இல்லை</string>
+    <string name="error_timeout">கோரிக்கை நேரம் முடிந்தது</string>
+</resources>

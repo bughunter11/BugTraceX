@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.78"
+        android:scaleY="0.78">
+        <path
+            android:pathData="M30.7,33L11.5,54L30.7,75"
+            android:strokeColor="#000000"
+            android:strokeWidth="5.6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M77.3,33L96.5,54L77.3,75"
+            android:strokeColor="#000000"
+            android:strokeWidth="5.6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M43,56L31,49M41,65L27,65M43,74L31,81M65,56L77,49M67,65L81,65M65,74L77,81M49.5,31L44,21.5M58.5,31L64,21.5"
+            android:strokeColor="#000000"
+            android:strokeWidth="3.4"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M54,28.8a8.4,8.4 0 1,1 0,16.8a8.4,8.4 0 1,1 0,-16.8z"
+            android:fillColor="#000000" />
+        <path
+            android:pathData="M40,65a14,18 0 1,0 28,0a14,18 0 1,0 -28,0z M52.9,53h2.2v24h-2.2z"
+            android:fillColor="#000000"
+            android:fillType="evenOdd" />
+    </group>
+</vector>

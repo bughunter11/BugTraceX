@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BugTraceX</string>
+    <string name="host_scanner">ماسح المضيفين</string>
+    <string name="cidr_scanner">ماسح CIDR</string>
+    <string name="start_scan">بدء الفحص</string>
+    <string name="stop_scan">إيقاف الفحص</string>
+    <string name="scan_results">نتائج الفحص</string>
+    <string name="target_hint">أدخل الهدف (نطاق/IP)</string>
+    <string name="cidr_hint">أدخل CIDR (مثال: 192.168.1.0/24)</string>
+    <string name="port_hint">المنفذ (الافتراضي 80)</string>
+    <string name="threads_hint">الخيوط (الافتراضي 50)</string>
+    <string name="timeout_hint">المهلة (الافتراضي 5 ث)</string>
+    <string name="scanning">جارٍ الفحص…</string>
+    <string name="scan_complete">اكتمل الفحص</string>
+    <string name="scan_stopped">تم إيقاف الفحص</string>
+    <string name="no_results">لم يتم العثور على نتائج</string>
+    <string name="clear_results">مسح</string>
+    <string name="export_results">تصدير</string>
+    <string name="live_hosts">النشطة: %d</string>
+    <string name="scanned_count">تم فحصها: %d</string>
+    <string name="speed">%s طلب/ث</string>
+    <string name="cdn_detected">تم اكتشاف CDN</string>
+    <string name="real_ip">عنوان IP الحقيقي</string>
+    <string name="status_code">الحالة</string>
+    <string name="server_type">الخادم</string>
+    <string name="error_invalid_input">إدخال غير صالح</string>
+    <string name="error_no_internet">لا يوجد اتصال بالإنترنت</string>
+    <string name="error_timeout">انتهت مهلة الطلب</string>
+</resources>

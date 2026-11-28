@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="10dp"
+    android:gravity="center_vertical"
+    android:background="?attr/selectableItemBackground"
+    android:id="@+id/resultRow">
+
+    <!-- Left color bar -->
+    <View
+        android:id="@+id/colorBar"
+        android:layout_width="4dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="10dp"
+        android:background="@color/status_unknown"/>
+
+    <!-- Host name + sub info -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginEnd="6dp">
+
+        <TextView
+            android:id="@+id/txtTarget"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="12.5sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:fontFamily="monospace"/>
+
+        <TextView
+            android:id="@+id/txtSub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="10sp"
+            android:textColor="@color/text_hint"
+            android:layout_marginTop="2dp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:fontFamily="monospace"/>
+    </LinearLayout>
+
+    <!-- Status badge -->
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="@color/status_200"
+        android:padding="5dp"
+        android:layout_marginEnd="6dp"
+        android:fontFamily="monospace"/>
+
+    <!-- Server tag -->
+    <TextView
+        android:id="@+id/txtDetail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="9sp"
+        android:textStyle="bold"
+        android:padding="3dp"
+        android:layout_marginEnd="6dp"
+        android:maxLines="1"/>
+
+    <!-- Favorite star (only used/shown in History screen via HistoryResultAdapter) -->
+    <ImageButton
+        android:id="@+id/btnFavorite"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/ic_star_outline"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Favorite"
+        android:padding="2dp"
+        android:scaleType="centerInside"
+        android:visibility="gone"/>
+
+    <!-- Copy icon -->
+    <ImageButton
+        android:id="@+id/btnCopyRow"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/ic_copy"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:tint="@color/text_hint"
+        android:contentDescription="Copy"
+        android:padding="2dp"
+        android:scaleType="centerInside"/>
+
+</LinearLayout>

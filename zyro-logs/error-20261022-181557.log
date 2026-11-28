@@ -1,0 +1,12 @@
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:packageReleaseResources FAILED
+ERROR: /data/user/0/com.zyronix.zyrostudio/files/home/projects/current/app/src/main/res/values-hi/strings.xml.bak: Resource and asset merger: The file name must end with .xml
+> Task :app:mergeReleaseResources FAILED
+1: Task failed with an exception.
+* What went wrong:
+Execution failed for task ':app:packageReleaseResources'.
+> /data/user/0/com.zyronix.zyrostudio/files/home/projects/current/app/src/main/res/values-hi/strings.xml.bak: Error: The file name must end with .xml
+2: Task failed with an exception.
+Execution failed for task ':app:mergeReleaseResources'.
+BUILD FAILED in 6s
+PROJECT BUILD: FAIL (see error lines above; full log: files/home/logs/10.log)

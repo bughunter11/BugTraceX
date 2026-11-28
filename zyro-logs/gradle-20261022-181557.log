@@ -1,0 +1,64 @@
+Reusing configuration cache.
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:generateReleaseResValues UP-TO-DATE
+> Task :app:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :app:buildKotlinToolingMetadata UP-TO-DATE
+> Task :app:generateReleaseResources
+> Task :app:checkReleaseDuplicateClasses UP-TO-DATE
+> Task :app:checkReleaseAarMetadata UP-TO-DATE
+> Task :app:mergeReleaseNativeLibs NO-SOURCE
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:stripReleaseDebugSymbols NO-SOURCE
+> Task :app:createReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractReleaseNativeSymbolTables NO-SOURCE
+> Task :app:extractDeepLinksRelease UP-TO-DATE
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:mergeReleaseArtProfile UP-TO-DATE
+> Task :app:extractProguardFiles UP-TO-DATE
+> Task :app:mergeReleaseStartupProfile UP-TO-DATE
+> Task :app:mergeReleaseShaders UP-TO-DATE
+> Task :app:processReleaseMainManifest UP-TO-DATE
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:javaPreCompileRelease UP-TO-DATE
+> Task :app:extractReleaseVersionControlInfo UP-TO-DATE
+> Task :app:collectReleaseDependencies UP-TO-DATE
+> Task :app:sdkReleaseDependencyData UP-TO-DATE
+> Task :app:validateSigningRelease UP-TO-DATE
+> Task :app:packageReleaseResources FAILED
+ERROR: /data/user/0/com.zyronix.zyrostudio/files/home/projects/current/app/src/main/res/values-hi/strings.xml.bak: Resource and asset merger: The file name must end with .xml
+> Task :app:writeReleaseAppMetadata UP-TO-DATE
+> Task :app:writeReleaseSigningConfigVersions UP-TO-DATE
+> Task :app:mergeReleaseAssets UP-TO-DATE
+> Task :app:processReleaseNavigationResources
+> Task :app:processReleaseManifest
+> Task :app:mergeReleaseResources FAILED
+ERROR: /data/user/0/com.zyronix.zyrostudio/files/home/projects/current/app/src/main/res/values-hi/strings.xml.bak: Resource and asset merger: The file name must end with .xml
+FAILURE: Build completed with 2 failures.
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:packageReleaseResources'.
+> /data/user/0/com.zyronix.zyrostudio/files/home/projects/current/app/src/main/res/values-hi/strings.xml.bak: Error: The file name must end with .xml
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:mergeReleaseResources'.
+> /data/user/0/com.zyronix.zyrostudio/files/home/projects/current/app/src/main/res/values-hi/strings.xml.bak: Error: The file name must end with .xml
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+BUILD FAILED in 6s
+26 actionable tasks: 6 executed, 20 up-to-date
+Configuration cache entry reused.

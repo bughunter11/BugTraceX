@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BugTraceX</string>
+    <string name="host_scanner">होस्ट स्कॅनर</string>
+    <string name="cidr_scanner">CIDR स्कॅनर</string>
+    <string name="start_scan">स्कॅन सुरू करा</string>
+    <string name="stop_scan">स्कॅन थांबवा</string>
+    <string name="scan_results">स्कॅन निकाल</string>
+    <string name="target_hint">टार्गेट टाका (डोमेन/IP)</string>
+    <string name="cidr_hint">CIDR टाका (उदा. 192.168.1.0/24)</string>
+    <string name="port_hint">पोर्ट (डीफॉल्ट 80)</string>
+    <string name="threads_hint">थ्रेड्स (डीफॉल्ट 50)</string>
+    <string name="timeout_hint">टाइमआउट (डीफॉल्ट 5 सेकंद)</string>
+    <string name="scanning">स्कॅन होत आहे…</string>
+    <string name="scan_complete">स्कॅन पूर्ण झाले</string>
+    <string name="scan_stopped">स्कॅन थांबवले</string>
+    <string name="no_results">कोणतेही निकाल सापडले नाहीत</string>
+    <string name="clear_results">साफ करा</string>
+    <string name="export_results">एक्सपोर्ट</string>
+    <string name="live_hosts">लाइव्ह: %d</string>
+    <string name="scanned_count">स्कॅन केलेले: %d</string>
+    <string name="speed">%s विनंत्या/सेकंद</string>
+    <string name="cdn_detected">CDN आढळले</string>
+    <string name="real_ip">खरा IP</string>
+    <string name="status_code">स्टेटस</string>
+    <string name="server_type">सर्व्हर</string>
+    <string name="error_invalid_input">अवैध इनपुट</string>
+    <string name="error_no_internet">इंटरनेट कनेक्शन नाही</string>
+    <string name="error_timeout">विनंतीची वेळ संपली</string>
+</resources>
